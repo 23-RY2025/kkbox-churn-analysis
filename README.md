@@ -7,7 +7,7 @@ https://www.kaggle.com/c/kkbox-churn-prediction-challenge
 
 **Tools:** Python (pandas), Jupyter, Tableau Public. Requires pandas.
 
-**Dashboard:** [paste your Tableau Public link]
+**Dashboard:** https://public.tableau.com/app/profile/aleena.ry/viz/KKBoxchurnbypriceandrenewaltype/Churnbypriceandrenewaltype
 
 ## Approach
 1. Read the large transactions file in chunks and kept only users with a renewal label.
